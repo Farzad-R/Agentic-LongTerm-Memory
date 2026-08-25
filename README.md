@@ -1,3 +1,5 @@
+
+
 # 🧠 Agentic Long-Term Memory
 
 This project explores the concept of long-term memory in AI agents and demonstrates how to build agentic memory systems using various approaches and tools. 
@@ -41,11 +43,11 @@ PDF available in the repo: `letta/MemGPT_Paper.pdf`
 4. Run the chatbots
     - Run in terminal:
         ```bash
-        python src/bot.py
+        python src/chat_in_terminal.py
         ```
     - Run with Gradio UI (all 3 chatbot versions available):
         ```bash
-        python src/bot_ui.py
+        python src/chat_in_ui.py
         ```
     
 # Project Schemas:
@@ -129,6 +131,3 @@ images/
 **`src` Folder Structure**
 
 ![Schema 9](images/src_structure.png)
-
-
-
